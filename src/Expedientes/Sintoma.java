@@ -9,6 +9,22 @@ public class Sintoma {
         this.valor = valor;
     }
 
+    public String getNombreSintoma() {
+        return nombreSintoma;
+    }
+
+    public void setNombreSintoma(String nombreSintoma) {
+        this.nombreSintoma = nombreSintoma;
+    }
+
+    public String getValor() {
+        return valor;
+    }
+
+    public void setValor(String valor) {
+        this.valor = valor;
+    }
+
     @Override
     public String toString() {
         return nombreSintoma + " (" + valor + ")";

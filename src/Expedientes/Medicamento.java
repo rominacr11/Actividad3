@@ -11,6 +11,30 @@ public class Medicamento {
         this.frecuencia = frecuencia;
     }
 
+    public String getDosis() {
+        return dosis;
+    }
+
+    public void setDosis(String dosis) {
+        this.dosis = dosis;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getFrecuencia() {
+        return frecuencia;
+    }
+
+    public void setFrecuencia(String frecuencia) {
+        this.frecuencia = frecuencia;
+    }
+
     @Override
     public String toString() {
         return nombre + " (" + dosis + ", " + frecuencia + ")";
